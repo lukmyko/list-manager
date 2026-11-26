@@ -1,0 +1,16 @@
+# Байткод та кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Віртуальні середовища
+venv/
+.venv/
+env/
+ENV/
+
+# Середовища розробки та системні файли
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
